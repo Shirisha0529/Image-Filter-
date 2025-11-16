@@ -1,0 +1,28 @@
+# 🖼️ Image Filter App (Python Tkinter)
+
+A simple and user-friendly **Image Filter Application** built using **Python**, **Tkinter**, and **Pillow (PIL)**.  
+This app allows users to open an image, apply various filters, preview them instantly, and save the edited output.
+
+---
+
+## 🚀 Features
+
+✔ Open and display images
+✔ Apply real-time filters:
+- **Black & White (Grayscale)**
+- **Sharpen**
+- **Brightness Enhancement**
+✔ Save the edited image
+✔ Clean and simple graphical interface
+
+---
+
+## 🛠️ Technologies Used
+
+- **Python**
+- **Tkinter** (GUI)
+- **Pillow (PIL)** (Image processing)
+
+---
+
+
